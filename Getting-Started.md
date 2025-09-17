@@ -12,6 +12,15 @@ Download the latest binary from [Releases](https://github.com/Keyz078/nftp/relea
 
 For Linux (amd64):
 ```bash
-wget https://github.com/Keyz078/nftp/releases/download/vX.Y.Z/nftp-linux-amd64
-chmod +x nftp-linux-amd64
-./nftp-linux-amd64
+wget https://github.com/Keyz078/nftp/releases/download/vX.Y.Z/nftp-amd64
+chmod +x nftp-amd64
+./nftp-amd64
+```
+
+For Linux (arm64):
+```bash
+wget https://github.com/Keyz078/nftp/releases/download/vX.Y.Z/nftp-linux-arm64
+chmod +x nftp-arm64
+./nftp-arm64
+```
+
