@@ -24,3 +24,15 @@ chmod +x nftp-arm64
 ./nftp-arm64
 ```
 
+From Source
+```bash
+git clone https://github.com/Keyz078/nftp.git
+cd nftp
+pip install -r requirements.txt
+python3 nftp.py
+```
+
+Run
+```bash
+nftp
+```
